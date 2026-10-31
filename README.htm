@@ -261,6 +261,11 @@ that the output of the legacy dialects does not change. The results are in
 <p><img src="./images/MarkdownProcessorDemo.png" alt="Markdown Processor Demo" /></p>
 <p>More details: <a href="https://ethea.it/docs/markdowntools/MarkdownProcessor/TMarkdownToHTML-Demo">Markdown Processor Demo</a>. Complete documentation of the library: <a href="https://ethea.it/docs/markdowntools/MarkdownProcessor/Markdown-Processor">Markdown Processor</a>.</p>
 <h2 id="release-notes">Release Notes</h2>
+<p>31 Oct 2026: ver. 2.1.2</p>
+<ul>
+<li>Math as image (<code>mmrCodeCogsImage</code>, used by HTMLViewer and by MarkDownToHTML.exe): the formulas are requested at 110 dpi (<code>\dpi{110}</code>), the size of the text; latex.codecogs.com returns images at 300 dpi by default, three times larger than the text</li>
+<li><code>MarkDown Support Test.md</code>: new section “Image formats”, with the same image in JPEG, PNG, animated GIF, SVG and WebP</li>
+</ul>
 <p>22 Oct 2026: ver. 2.1.1</p>
 <ul>
 <li>DaringFireball and TxtMark dialects: fixed a stack overflow with long documents (many lines or many paragraphs): the lists of lines and blocks of the legacy engine are freed in a loop instead of by recursion</li>
@@ -308,7 +313,7 @@ that the output of the legacy dialects does not change. The results are in
 <li>Added “-unsafe” command line option to MarkDownToHTML.exe (safe mode is the default)</li>
 <li>Fixed safe mode: unsafe HTML elements (script, iframe, object, applet, frame…) are now correctly escaped</li>
 <li>Math formulas: replaced the deprecated Google Chart API with the CodeCogs LaTeX renderer</li>
-<li>Math formulas: added support for centered formula blocks using the <img class="math" src="https://latex.codecogs.com/png.image?..." alt="..." /> syntax</li>
+<li>Math formulas: added support for centered formula blocks using the <img class="math" src="https://latex.codecogs.com/png.image?%5Cdpi%7B110%7D..." alt="..." /> syntax</li>
 <li>Improved tables support</li>
 <li>TUtils.codeEncode now encodes spaces as %20</li>
 <li>Aligned with upstream FPC-markdown by Miguel A. Risco-Castillo</li>

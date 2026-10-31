@@ -152,7 +152,7 @@ begin
     C.AllowUnsafe := True;
     Assert.AreEqual('<p><b>x</b> <span class="math">\(y\)</span></p>'#10, Fragment(C));
     C.MathRendering := mmrCodeCogsImage;
-    Assert.AreEqual('<p><b>x</b> <img class="math" src="https://latex.codecogs.com/png.image?y" alt="y" /></p>'#10, Fragment(C));
+    Assert.AreEqual('<p><b>x</b> <img class="math" src="https://latex.codecogs.com/png.image?%5Cdpi%7B110%7Dy" alt="y" /></p>'#10, Fragment(C));
     C.Extensions := C.Extensions - [mexMath];
     Assert.AreEqual('<p><b>x</b> $y$</p>'#10, Fragment(C));
     C.CssStyle.Text := '<style>p{}</style>';

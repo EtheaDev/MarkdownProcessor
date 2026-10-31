@@ -247,25 +247,25 @@
  },
  {
   "markdown": "$E=mc^2$\n",
-  "html": "<p><img class=\"math\" src=\"https://latex.codecogs.com/png.image?E%3Dmc%5E2\" alt=\"E=mc^2\" /></p>\n",
+  "html": "<p><img class=\"math\" src=\"https://latex.codecogs.com/png.image?%5Cdpi%7B110%7DE%3Dmc%5E2\" alt=\"E=mc^2\" /></p>\n",
   "example": 42,
   "section": "Math images"
  },
  {
   "markdown": "$$\n\\frac{a}{b}\n$$\n",
-  "html": "<div class=\"math\" style=\"text-align:center;\"><img class=\"math\" src=\"https://latex.codecogs.com/png.image?%5Cfrac%7Ba%7D%7Bb%7D\" alt=\"\\frac{a}{b}\" /></div>\n",
+  "html": "<div class=\"math\" style=\"text-align:center;\"><img class=\"math\" src=\"https://latex.codecogs.com/png.image?%5Cdpi%7B110%7D%5Cfrac%7Ba%7D%7Bb%7D\" alt=\"\\frac{a}{b}\" /></div>\n",
   "example": 43,
   "section": "Math images"
  },
  {
   "markdown": "$a<b$\n",
-  "html": "<p><img class=\"math\" src=\"https://latex.codecogs.com/png.image?a%3Cb\" alt=\"a&lt;b\" /></p>\n",
+  "html": "<p><img class=\"math\" src=\"https://latex.codecogs.com/png.image?%5Cdpi%7B110%7Da%3Cb\" alt=\"a&lt;b\" /></p>\n",
   "example": 44,
   "section": "Math images"
  },
  {
   "markdown": "$$x$$ inline\n",
-  "html": "<p><img class=\"math\" src=\"https://latex.codecogs.com/png.image?x\" alt=\"x\" /> inline</p>\n",
+  "html": "<p><img class=\"math\" src=\"https://latex.codecogs.com/png.image?%5Cdpi%7B110%7Dx\" alt=\"x\" /> inline</p>\n",
   "example": 45,
   "section": "Math images"
  },

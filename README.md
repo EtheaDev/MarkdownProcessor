@@ -164,6 +164,10 @@ More details: [Markdown Processor Demo](https://ethea.it/docs/markdowntools/Mark
 
 ## Release Notes ##
 
+31 Oct 2026: ver. 2.1.2
+- Math as image (`mmrCodeCogsImage`, used by HTMLViewer and by MarkDownToHTML.exe): the formulas are requested at 110 dpi (`\dpi{110}`), the size of the text; latex.codecogs.com returns images at 300 dpi by default, three times larger than the text
+- `MarkDown Support Test.md`: new section "Image formats", with the same image in JPEG, PNG, animated GIF, SVG and WebP
+
 22 Oct 2026: ver. 2.1.1
 - DaringFireball and TxtMark dialects: fixed a stack overflow with long documents (many lines or many paragraphs): the lists of lines and blocks of the legacy engine are freed in a loop instead of by recursion
 - Tests: a long document converted with the legacy dialects
