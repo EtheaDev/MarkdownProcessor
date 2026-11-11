@@ -87,3 +87,20 @@ Standard VSoft.CommandLineParser pattern, split across units:
 Adding a command means: register it + its options in `BootstrapCli`, store option values in a `TOptionsFor*` class, implement an `Execute` body, and `TCommandBroker.RegisterCommand` a handler that calls it.
 
 Note: the `processfolder` command (`TOptionsForProcessFolder.Execute`) is a registered-but-empty **TODO stub** — it parses args but does nothing yet.
+
+## DPM package (delphi.dev)
+
+The library is also published as a DPM package (Delphi Package Manager, https://delphi.dev,
+organization EtheaDev): spec `EtheaDev.MarkdownProcessor.dspec` in the root (id `EtheaDev.MarkdownProcessor`). It is packed from the GitHub
+clone and pushed by `D:\ETHEA\GitHub_EtheaDev\_sync\sync_project.py MarkdownProcessor --release`; `version`
+is aligned to the README release notes automatically and `repositoryCommit: '#HASH#'` is replaced
+at pack time: don't edit them by hand.
+
+**Keep the dspec aligned with the packages and the Setup**: when a package folder is added or
+removed (new Delphi version), a `.dpk` is added/renamed, a new kind of file is needed by the
+packages (`.dfm`, `.res`, `.dcr`, ...), or a platform is enabled/disabled in a runtime `.dproj`,
+update `targetPlatforms` / `templates` (`source`, `build`, `design`) in the same commit. Check
+with `python D:\ETHEA\GitHub_EtheaDev\_sync\dpm_tools.py MarkdownProcessor`: the publishing script refuses
+to commit/release while the check fails.
+
+- Delphi XE6 to 13, Win32/Win64; `EtheaDev.HelpChatAI` depends on this package (`[2.1.2,)`).

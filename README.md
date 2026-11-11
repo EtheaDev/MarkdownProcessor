@@ -39,6 +39,16 @@ To install manually, open `Packages\<Delphi version>\MarkdownProcessor.groupproj
 
 ---
 
+## Installation with DPM (Delphi Package Manager)
+
+The library is also published on [delphi.dev](https://delphi.dev/packages/etheadev.markdownprocessor) as the package **EtheaDev.MarkdownProcessor** (Delphi XE6 to 13, Win32 and Win64): you can install it with [DPM, the Delphi Package Manager](https://delphi.dev), as an alternative to the Setup. From the IDE, right click on your project in the Project Manager and choose *Manage DPM Packages*, or from the command line:
+
+```
+dpm install EtheaDev.MarkdownProcessor <path of your project>.dproj
+```
+
+DPM downloads the package, builds it for the Delphi version and the platforms of your project and adds it to the project. The package contains the library and the TMarkdownToHTML component; the MarkDownToHTML.exe utility is installed only by the Setup.
+
 ## Using the MarkDownToHTML.exe utility
 
 With MarkDownToHTML.exe you can transform a markdown file to HTML using different markdown dialects or StyleSheet.
@@ -163,6 +173,9 @@ The VCL demo in `Demo\MarkdownProcessorDemo` converts the sample document `TestF
 More details: [Markdown Processor Demo](https://ethea.it/docs/markdowntools/MarkdownProcessor/TMarkdownToHTML-Demo). Complete documentation of the library: [Markdown Processor](https://ethea.it/docs/markdowntools/MarkdownProcessor/Markdown-Processor).
 
 ## Release Notes ##
+
+11 Nov 2026: ver. 2.1.3
+- Compatibility with Delphi 13.2
 
 31 Oct 2026: ver. 2.1.2
 - Math as image (`mmrCodeCogsImage`, used by HTMLViewer and by MarkDownToHTML.exe): the formulas are requested at 110 dpi (`\dpi{110}`), the size of the text; latex.codecogs.com returns images at 300 dpi by default, three times larger than the text
